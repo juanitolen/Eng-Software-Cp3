@@ -1,0 +1,13 @@
+App GymTrack — um app para academias acompanharem treinos de alunos.
+-------------------------------------------------------------
+3 RFs e 3 RNFs para o GymTrack. 
+
+RFs:
+RF01: O sistema deve permitir ao usuario marcar checkin nos treinos.
+RF02: O sistema deve salvar e mostrar ao usuario o exercicio e modalidade realizado de treino.
+RF03: O sistema deve avisar novidades e eventos da academia.
+
+RNFs:
+RNF01: O sistema deve permitir checkin em um raio maximo de 50km de distancia da academia.
+RNF02: O sistema deve estar disponivel 99% do tempo.
+RNF03: O sistema deve permitir 10mil usuarios simultaneos.

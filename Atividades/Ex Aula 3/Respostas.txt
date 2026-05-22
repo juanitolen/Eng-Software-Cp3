@@ -1,0 +1,9 @@
+# REFLEXÃO:
+# 1. Qual a diferença entre RF e RNF que você percebeu na prática?
+RF o usuario pode interagir e se torna algo que o usuario vai utilizar, RNF é como a aplicação vai se comportar nao necessariamente o usuario vai interagir com isso mas vai impactar na experiencia de usuario.
+
+# 2. O que aconteceria se esquecêssemos o RNF de performance?
+O app pode performar mal, demorar muito para rodar, travar ou cair.
+
+# 3. Cite 1 RNF que o GymTrack deveria ter mas que você não implementou.
+Os dados pessoais como endereço, telefone, idade devem ser protegidos com criptografia como AES-256 quando armazenados.

@@ -1,0 +1,23 @@
+UC-02: Emprestar Livro
+Ator: Leitor
+
+Pré-condições:
+Leitor cadastrado no sistema
+Leitor autenticado
+Livro cadastrado no sistema
+
+Fluxo Principal:
+Leitor seleciona a opção “Emprestar Livro”
+Sistema solicita identificação do livro
+Sistema verifica disponibilidade do livro
+Sistema registra o empréstimo
+Sistema define data de devolução
+Sistema confirma o empréstimo ao leitor
+
+Fluxo de Exceção:
+Livro indisponível → sistema informa indisponibilidade e encerra operação
+Leitor com pendências (multa/limite excedido) → sistema bloqueia empréstimo
+
+Pós-condições:
+Livro marcado como emprestado
+Empréstimo registrado no sistema com data de devolução definida

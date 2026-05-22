@@ -1,0 +1,21 @@
+Context: Cliente solicitou um programa para converter temperaturas com facilidade de Celcius para Fahrenheit e vice versa. 
+
+
+PARTE 1: Elicitação (10 min)
+Imagine que você entrevistou o usuário:
+"Eu trabalho com receitas internacionais e sempre 
+preciso converter temperaturas. Às vezes a receita 
+vem em Fahrenheit mas meu forno é em Celsius. 
+Preciso de algo rápido que converta nos dois sentidos."
+
+Sua tarefa:
+Identifique os requisitos:
+Requisitos Funcionais (RF):
+
+RF01: O usuario deve escolher se quer converter em Celsiuselcius ou Fahrenheit.
+RF02: O usuario deve colocar a temperatura.
+RF03: O programa retorna as duas temperaturas.
+
+Requisitos Não-Funcionais (RNF):
+RNF01: O programa deve ser simples e em texto (CLI).
+RNF02: A conversao deve ser instantanea.
